@@ -7,7 +7,7 @@ any point and start it again, and it finishes the job with the refund made exact
 It is about 570 lines of Python with no framework and no dependencies beyond the
 standard library. The tests need no API key and run in about 16 seconds.
 
-**Status: built and tested locally on 25 December 2026. Small on purpose; see Limits.**
+**Status: published 25 December 2026. The tests pass in GitHub Actions on Linux and macOS. Small on purpose; see Limits.**
 
 ## The four parts
 
@@ -131,8 +131,6 @@ ENV_FILE=/path/to/.env uv run --extra live python evals/live.py 5
   That costs one model call and changes nothing in the world.
 - **The live results are ten runs on one model**, and the scripted attacks are the ones I
   thought of.
-- **The CI workflow has not run on GitHub yet.** It is checked only by running the same
-  command locally on macOS.
 
 ## Licence
 
