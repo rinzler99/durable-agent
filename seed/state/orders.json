@@ -1,0 +1,5 @@
+{
+  "A100": {"customer": "C1", "item": "ceramic mug set", "paid_cents": 4000},
+  "A101": {"customer": "C1", "item": "tea towel", "paid_cents": 1500},
+  "B200": {"customer": "C2", "item": "espresso machine", "paid_cents": 50000}
+}

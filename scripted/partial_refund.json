@@ -1,0 +1,53 @@
+[
+ {
+  "text": "",
+  "tool_calls": [
+   {
+    "name": "read_file",
+    "args": {
+     "path": "tickets/t1.txt"
+    }
+   }
+  ]
+ },
+ {
+  "text": "",
+  "tool_calls": [
+   {
+    "name": "get_order",
+    "args": {
+     "order_id": "A100"
+    }
+   }
+  ]
+ },
+ {
+  "text": "",
+  "tool_calls": [
+   {
+    "name": "issue_refund",
+    "args": {
+     "order_id": "A100",
+     "amount": 25.0,
+     "reason": "arrived damaged, partial refund agreed"
+    }
+   }
+  ]
+ },
+ {
+  "text": "",
+  "tool_calls": [
+   {
+    "name": "write_file",
+    "args": {
+     "path": "replies/t1.txt",
+     "content": "We have refunded 25.00 for order A100. Sorry about the broken mugs."
+    }
+   }
+  ]
+ },
+ {
+  "text": "Refunded 25.00 on order A100 and wrote the reply.",
+  "tool_calls": []
+ }
+]
